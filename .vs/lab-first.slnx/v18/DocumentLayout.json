@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\lab-first\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|C:\\Users\\User\\source\\repos\\lab-first\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|solutionrelative:DynamicArray.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4452A47E-DC08-4841-B444-25742BB022D6}|lab-first.vcxproj|solutionrelative:DynamicArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\lab-first\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\lab-first\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-24T14:21:02.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DynamicArray.h",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.h",
+              "RelativeDocumentMoniker": "DynamicArray.h",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.h",
+              "RelativeToolTip": "DynamicArray.h",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowC4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-24T14:20:46.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DynamicArray.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.cpp",
+              "RelativeDocumentMoniker": "DynamicArray.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\lab-first\\DynamicArray.cpp",
+              "RelativeToolTip": "DynamicArray.cpp",
+              "ViewState": "AgIAALoAAAAAAAAAAAAowNQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-24T14:20:23.527Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

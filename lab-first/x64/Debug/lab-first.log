@@ -1,0 +1,5 @@
+﻿  DynamicArray.cpp
+C:\Users\User\source\repos\lab-first\DynamicArray.cpp(94,26): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  main.cpp
+  Создание кода...
+  lab-first.vcxproj -> C:\Users\User\source\repos\lab-first\x64\Debug\lab-first.exe
